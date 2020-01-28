@@ -8,20 +8,18 @@ Install and Setup:<br>
 
 Include WANDB in Training Script:<br>
 
-`import wandb`<br>
-`wandb.init(project="cs109b_groupproject")`<br>
+`import wandb`
+`from wandb.keras import WandbCallback`
+`wandb.init(project="cs109b_groupproject")`
 <br>
  `... model instantiation code ...`<br>
 <br>
 `# Log metrics with wandb`<br>
-`for _ in range(num_epochs):`<br>
-`  train_model()`<br>
-`  loss = calulate_loss()`<br>
-`  wandb.log({"Loss": loss})`<br>
+`model.fit(X_train, y_train, validationData=(X_test, y_test)
+   epochs=config.epochs, callbacks=[WandbCallback()])`
 <br>
 `# Save model to wandb`<br>
-`np.save("weights", weights)`<br>
-`wandb.save("weights.npy")`<br>
+`model.save(os.path.join(wandb.run.dir, "model.h5"))`<br>
 
 <br>
 Execute training script as normal.  Additional wandb logging entries will be displayed.
