@@ -4,24 +4,24 @@ The project page is at https://app.wandb.ai/mcdomx/cs109b_groupproject
 
 Install and Setup:<br>
 `pip install --upgrade wandb`<br>
-`wandb login <wandb token>` (visit project page and login)
+`wandb login <wandb token>` (visit project page and login)<br>
 
 Include WANDB in Training Script:<br>
 
-`import wandb`
-`wandb.init(project="cs109b_groupproject")`
- `Model instantiation code ...`
-`\# Log metrics with wandb`
- 
-`for _ in range(num_epochs):`
-`  train_model()`
-`  loss = calulate_loss()`
-`  wandb.log({"Loss": loss})`
+`import wandb`<br>
+`wandb.init(project="cs109b_groupproject")`<br>
+ `Model instantiation code ...`<br>
+`\# Log metrics with wandb`<br>
+ <br>
+`for _ in range(num_epochs):`<br>
+`  train_model()`<br>
+`  loss = calulate_loss()`<br>
+`  wandb.log({"Loss": loss})`<br>
+<br>
+`\# Save model to wandb`<br>
+<br>
+`np.save("weights", weights)`<br>
+`wandb.save("weights.npy")`<br>
 
-`\# Save model to wandb`
-
-`np.save("weights", weights)`
-`wandb.save("weights.npy")`
-
-
+<br>
 Execute training script as normal.  Additional wandb logging entries will be displayed.
