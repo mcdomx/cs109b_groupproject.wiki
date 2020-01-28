@@ -8,9 +8,9 @@ Install and Setup:<br>
 
 Include WANDB in Training Script:<br>
 
-`import wandb`
-`from wandb.keras import WandbCallback`
-`wandb.init(project="cs109b_groupproject")`
+`import wandb`<br>
+`from wandb.keras import WandbCallback`<br>
+`wandb.init(project="cs109b_groupproject")`<br>
 <br>
  `... model instantiation code ...`<br>
 <br>
