@@ -11,14 +11,14 @@ Include WANDB in Training Script:<br>
 `import wandb`<br>
 `wandb.init(project="cs109b_groupproject")`<br>
  `Model instantiation code ...`<br>
-`\# Log metrics with wandb`<br>
+`# Log metrics with wandb`<br>
  <br>
 `for _ in range(num_epochs):`<br>
 `  train_model()`<br>
 `  loss = calulate_loss()`<br>
 `  wandb.log({"Loss": loss})`<br>
 <br>
-`\# Save model to wandb`<br>
+`# Save model to wandb`<br>
 <br>
 `np.save("weights", weights)`<br>
 `wandb.save("weights.npy")`<br>
