@@ -11,7 +11,7 @@ Include WANDB in Training Script:<br>
 `import wandb`<br>
 `wandb.init(project="cs109b_groupproject")`<br>
 <br>
- `Model instantiation code ...`<br>
+ `... model instantiation code ...`<br>
 <br>
 `# Log metrics with wandb`<br>
 `for _ in range(num_epochs):`<br>
