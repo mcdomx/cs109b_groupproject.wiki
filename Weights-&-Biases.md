@@ -16,7 +16,7 @@ Include WANDB in Training Script:<br>
 <br>
 `# Log metrics with wandb`<br>
 `model.fit(X_train, y_train, validationData=(X_test, y_test)
-   epochs=config.epochs, callbacks=[WandbCallback()])`
+   epochs=config.epochs, callbacks=[WandbCallback()])`<br>
 <br>
 `# Save model to wandb`<br>
 `model.save(os.path.join(wandb.run.dir, "model.h5"))`<br>
