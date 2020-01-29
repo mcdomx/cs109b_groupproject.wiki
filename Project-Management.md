@@ -8,14 +8,28 @@ New action items are documented and agreed at end of meeting.
 
 ## Team Meetings
 Team meetings are in-person each week. ~2 hours.  On-line meetings during week are ad-hoc.
-Team meetings will review actions and next steps.  Each team member will have at least one topic of responsibility  in the project and will lead discussions related to that specific area.
+Team meetings will review actions and next steps.  Each team member will review his/her topic(s) of responsibility  in the project and will lead discussions related to that specific area.
 
 ## Documentation / Web Page
-Project documentation will be done as much as possible in parallel to development.  Documentation should not be done only after development is complete.
+Project documentation will be done as much as possible in parallel to development.  Each member documents his/her topic of responsibility.
 
 ## General Timeline
-- Project Setup and Determine Objective and Scope
+SETUP (10%)
+- Project Setup / Determine Objective and Scope
 - Documentation Structure and Requirements
-- Initial Data/Model/Software Design
-- Development Loop: Develop->Test->Document->Design
+- Repo structure, management and processes
+
+DEVELOPMENT
+- Initial Data/Model/Software Design - "Master" Design Plan (30%)
+- Weekly Development Loop: Develop->Test->Document->Design (50%)
+
+IMPLEMENTATION (10%)
+- Clean up and fine-tune final design 
 - Final Documentation
+
+## Roles
+Roles will likely overlap in a small group; however, we will try to separate tasks as much as reasonable.  Areas to consider for separating responsibilities include:
+- Data handling and design
+- Documentation coordination (web page development)
+- Project coordination (communication, tracking, planning, scheduling)
+- Git repo management / Version management
