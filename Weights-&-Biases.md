@@ -4,14 +4,14 @@ The project page is at https://app.wandb.ai/mcdomx/cs109b_groupproject
 
 Install and Setup:<br>
 `pip install --upgrade wandb`<br>
-`run = wandb login <wandb token>` (visit project page and login)<br>
-`run.<model parameter> = XX` (e.g. `run.batch_size = 64`)<br>
+`wandb login <wandb token>` (visit project page and login)<br>
 
 Include WANDB in Training Script:<br>
 
 `import wandb`<br>
 `from wandb.keras import WandbCallback`<br>
-`wandb.init(project="cs109b_groupproject")`<br>
+`run = wandb.init(project="cs109b_groupproject")`<br>
+`run.<model parameter> = XX` (e.g. `run.batch_size = 64`)<br>
 <br>
  `... model instantiation code ...`<br>
 <br>
