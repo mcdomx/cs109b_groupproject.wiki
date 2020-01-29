@@ -4,7 +4,8 @@ The project page is at https://app.wandb.ai/mcdomx/cs109b_groupproject
 
 Install and Setup:<br>
 `pip install --upgrade wandb`<br>
-`wandb login <wandb token>` (visit project page and login)<br>
+`run = wandb login <wandb token>` (visit project page and login)<br>
+`run.<model parameter> = XX` (e.g. `run.batch_size = 64`)<br>
 
 Include WANDB in Training Script:<br>
 
