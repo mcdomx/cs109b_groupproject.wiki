@@ -14,16 +14,16 @@ Team meetings will review actions and next steps.  Each team member will review 
 Project documentation will be done as much as possible in parallel to development.  Each member documents his/her topic of responsibility.
 
 ## General Timeline
-SETUP (10%)
+SETUP (15%)
 - Project Setup / Determine Objective and Scope
 - Documentation Structure and Requirements
 - Repo structure, management and processes
 
-DEVELOPMENT
+DEVELOPMENT (70%)
 - Initial Data/Model/Software Design - "Master" Design Plan (30%)
-- Weekly Development Loop: Develop->Test->Document->Design (50%)
+- Weekly Development Loop: Develop->Test->Document->Design (40%)
 
-IMPLEMENTATION (10%)
+IMPLEMENTATION (15%)
 - Clean up and fine-tune final design 
 - Final Documentation
 
